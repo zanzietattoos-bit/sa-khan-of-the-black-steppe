@@ -1,0 +1,505 @@
+{
+ "slug": "khan-of-the-black-steppe",
+ "artist": "CHIMERA",
+ "album": "THE KHAN OF THE BLACK STEPPE",
+ "subtitle": "Ten tracks, one flat voice",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 1580.4,
+ "track_count": 10,
+ "status": "COMPLETE (audio unauditioned by a human; see the known caveats on the album page)",
+ "description": "A ten-track rap album narrated in the first person by Genghis Khan, in an alternate history where the Mongol horde rode iron engine-horses fuelled by distilled mare’s milk, and the Khan ordered every record of them burned. The narrator is cold, flat and exact: he counts women, horses, grain and fuel in the same breath, snaps once or twice with no warning, then goes flat again. A dog called Rusty is in the background of everything and is never explained. Each track pairs a real episode from the Khan’s life with one invented piece of the alternate history; both are listed on the page.",
+ "credits": {
+  "artist_name": "CHIMERA (the artist name in the album’s own build config)",
+  "release": "NOT a Fare Evaders release",
+  "lyrics": "Final lyrics from the production brief, pasted unchanged; the writer is not named in the local files",
+  "voice_and_music": "Generated with Suno from the brief’s style prompts (two takes per track).",
+  "artwork": "Generated images and 5-second loops produced per the brief (cover, hero, Khan, Rusty, ten track images); no text in any image.",
+  "archive_note": "Assembled into Signal Archive by Rook Anvil’s workstream; copies only, originals untouched."
+ },
+ "audio_note": "MP3 320 kbps 44.1 kHz (encoded from the 24-bit 48 kHz WAV masters, which stay in the private archive and are not bundled). Winners plus one alternate take per track.",
+ "selection_status": "OPERATOR SELECTED (ana/picks.json). Nobody has listened to any of this audio.",
+ "alternates": "one alternate take per track (the runner-up)",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "Marmot Winter",
+   "src": "audio/01-marmot-winter.mp3",
+   "download": "audio/01-marmot-winter.mp3",
+   "duration": 158.46,
+   "thumb": "artwork/thumb-01.jpg",
+   "cover": "artwork/track-01.jpg",
+   "loop": "loops/loop-01.mp4",
+   "lyrics_file": "lyrics/01.txt",
+   "note": "NOBODY FEEDS YOU TWICE",
+   "hook": "NOBODY FEEDS YOU TWICE",
+   "bpm": 78,
+   "target_seconds": 190,
+   "palette": [
+    "#1b2a33",
+    "#0b0f12",
+    "#9fd3e6"
+   ],
+   "real": "Yesugei is poisoned at a Tatar meal, the clan abandons Hoelun and her children, they live on roots, onions, fish and marmots.",
+   "invented": "The cold engine left behind.",
+   "style_prompt": "dark industrial boom-bap, slow 78 BPM, sub bass like a diesel idling, morin khuur drone, low throat-singing underneath, wind noise, sparse metallic hi-hat like a cooling engine ticking, deadpan male rap vocal, flat and close-mic'd, no autotune, cinematic and bleak",
+   "pick_criteria": "Vocal is flat and close. Wind is audible. The dog bark is in the first second and the outro.",
+   "suno_id": "bc2f7cec-8c5b-4112-8570-90af309a130d",
+   "suno_url": "https://suno.com/song/bc2f7cec-8c5b-4112-8570-90af309a130d",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/01-marmot-winter.mp3",
+     "duration": 138.71,
+     "suno_id": "16a17490-9e50-4711-ae04-0a168c1116ea",
+     "suno_url": "https://suno.com/song/16a17490-9e50-4711-ae04-0a168c1116ea"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320054,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 2.9,
+    "true_peak_dbfs": -1.4,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.3
+   }
+  },
+  {
+   "n": 2,
+   "title": "The Fish",
+   "src": "audio/02-the-fish.mp3",
+   "download": "audio/02-the-fish.mp3",
+   "duration": 143.15,
+   "thumb": "artwork/thumb-02.jpg",
+   "cover": "artwork/track-02.jpg",
+   "loop": "loops/loop-02.mp4",
+   "lyrics_file": "lyrics/02.txt",
+   "note": "IT WAS A SMALL FISH",
+   "hook": "IT WAS A SMALL FISH",
+   "bpm": 70,
+   "target_seconds": 170,
+   "palette": [
+    "#2c2a22",
+    "#0d0c0a",
+    "#c9d6d8"
+   ],
+   "real": "Temujin and Khasar kill their older half-brother Begter after he takes a fish. Begter's last request is to spare Belgutei. Hoelun curses her sons with a list of animals.",
+   "invented": "Nothing. It is already the cruellest thing in the story.",
+   "style_prompt": "stripped minimal boom-bap, 70 BPM, dull kick like a fist on felt, single bowed morin khuur stabs, one arrow-whistle effect, deadpan low rap, whispered doubles on the hook, dry close room, tense and restrained",
+   "pick_criteria": "Hook doubles are whispered. No melodic singing anywhere. The dog is audible near the intro.",
+   "suno_id": "31220f6e-89eb-4967-81e2-d317fb082cab",
+   "suno_url": "https://suno.com/song/31220f6e-89eb-4967-81e2-d317fb082cab",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/02-the-fish.mp3",
+     "duration": 138.97,
+     "suno_id": "3e9fd3d6-7252-4a2e-a897-c7bf52a5731c",
+     "suno_url": "https://suno.com/song/3e9fd3d6-7252-4a2e-a897-c7bf52a5731c"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320060,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 6.3,
+    "true_peak_dbfs": -1.2,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.3
+   }
+  },
+  {
+   "n": 3,
+   "title": "Warm the Engine",
+   "src": "audio/03-warm-the-engine.mp3",
+   "download": "audio/03-warm-the-engine.mp3",
+   "duration": 169.87,
+   "thumb": "artwork/thumb-03.jpg",
+   "cover": "artwork/track-03.jpg",
+   "loop": "loops/loop-03.mp4",
+   "lyrics_file": "lyrics/03.txt",
+   "note": "NOBODY RIDES A COLD ONE",
+   "hook": "NOBODY RIDES A COLD ONE",
+   "bpm": 84,
+   "target_seconds": 200,
+   "palette": [
+    "#3a2a1e",
+    "#0f0a07",
+    "#ffb066"
+   ],
+   "real": "The horde's dependence on its mounts, remount strings, mare's milk as fuel for the rider.",
+   "invented": "The engines, and the crucifixion, told as maintenance. Track 9 pays it off.",
+   "style_prompt": "mid-tempo industrial hip hop, 84 BPM, rhythm built from engine ticks, bellows hiss and a hammer on iron, felt-muted kick, low brass drone, deadpan rap like a man reading a checklist, spoken-sung hook, sparse and gritty, nothing warm in the mix",
+   "pick_criteria": "Hook is spoken-sung, not sung. The groom verse stays completely flat. The last word is 'Breakfast' over idling.",
+   "suno_id": "35df67ad-45b7-4785-b55d-56494397e73b",
+   "suno_url": "https://suno.com/song/35df67ad-45b7-4785-b55d-56494397e73b",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/03-warm-the-engine.mp3",
+     "duration": 144.82,
+     "suno_id": "2d3da583-bfbe-49d8-bdb4-2a57cb8280f0",
+     "suno_url": "https://suno.com/song/2d3da583-bfbe-49d8-bdb4-2a57cb8280f0"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320051,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 5.8,
+    "true_peak_dbfs": -1.2,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.3
+   }
+  },
+  {
+   "n": 4,
+   "title": "Blood Brother",
+   "src": "audio/04-blood-brother.mp3",
+   "download": "audio/04-blood-brother.mp3",
+   "duration": 207.28,
+   "thumb": "artwork/thumb-04.jpg",
+   "cover": "artwork/track-04.jpg",
+   "loop": "loops/loop-04.mp4",
+   "lyrics_file": "lyrics/04.txt",
+   "note": "ANDA. COME AND SIT DOWN.",
+   "hook": "ANDA. COME AND SIT DOWN.",
+   "bpm": 68,
+   "target_seconds": 220,
+   "palette": [
+    "#262a2e",
+    "#0b0c0e",
+    "#b9c4cc"
+   ],
+   "real": "Jamukha and Temujin swear anda as boys by trading knucklebones. Jamukha boils seventy captives in cauldrons and his men desert him. They bind him and deliver him. Temujin executes the men who betrayed their lord. Jamukha refuses to be forgiven and asks to die without blood on the ground. Sources differ on the method.",
+   "invented": "The shared engine, and the ghost answering back.",
+   "style_prompt": "sparse dark hip hop, 68 BPM, bowed morin khuur, knucklebones rattled for percussion, slow kick, long sub swells, reverb-soaked whispered ghost vocal answering a flat deadpan lead, duet feel but never harmonised, funereal",
+   "pick_criteria": "The ghost voice is clearly different from the lead. Knucklebone percussion is audible. The dog is silent in verse 3.",
+   "suno_id": "0dab36e9-0f81-42ee-bb1c-092b584f15c9",
+   "suno_url": "https://suno.com/song/0dab36e9-0f81-42ee-bb1c-092b584f15c9",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/04-blood-brother.mp3",
+     "duration": 204.49,
+     "suno_id": "fdc5c207-0203-46b1-b771-12f27aa86c04",
+     "suno_url": "https://suno.com/song/fdc5c207-0203-46b1-b771-12f27aa86c04"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320041,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 6.7,
+    "true_peak_dbfs": -1.2,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.3
+   }
+  },
+  {
+   "n": 5,
+   "title": "The Finger",
+   "src": "audio/05-the-finger.mp3",
+   "download": "audio/05-the-finger.mp3",
+   "duration": 94.41,
+   "thumb": "artwork/thumb-05.jpg",
+   "cover": "artwork/track-05.jpg",
+   "loop": "loops/loop-05.mp4",
+   "lyrics_file": "lyrics/05.txt",
+   "note": "CARRY THE ONE",
+   "hook": "CARRY THE ONE",
+   "bpm": 92,
+   "target_seconds": 150,
+   "palette": [
+    "#3b1a12",
+    "#0d0706",
+    "#ffcf8a"
+   ],
+   "real": "Borte is taken by the Merkits and recovered months later, already pregnant. Her first son is named Jochi, which means guest. Bo'orchu is one of Temujin's oldest companions.",
+   "invented": "The finger. It is the album's one unexplained snap. Nothing triggers it and nothing comments on it.",
+   "style_prompt": "minimal industrial trap, 92 BPM, tense and tidy, ledger-scratch percussion, one sustained low drone, the beat stutters and drops out completely for the shouted line then returns exactly as before, flat deadpan rap with one sudden unhinged shout, then flat again as if nothing happened",
+   "pick_criteria": "The beat drops out fully for the shout and returns identically. The shout is a single line. Everything else is flat.",
+   "suno_id": "79b9d2b7-e8ed-45c8-ae42-43d4107f79a6",
+   "suno_url": "https://suno.com/song/79b9d2b7-e8ed-45c8-ae42-43d4107f79a6",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/05-the-finger.mp3",
+     "duration": 128.1,
+     "suno_id": "35f674fa-b733-42c7-81c8-43b8012232ae",
+     "suno_url": "https://suno.com/song/35f674fa-b733-42c7-81c8-43b8012232ae"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320092,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 2.1,
+    "true_peak_dbfs": -1.3,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.0
+   }
+  },
+  {
+   "n": 6,
+   "title": "Airag-Black",
+   "src": "audio/06-airag-black.mp3",
+   "download": "audio/06-airag-black.mp3",
+   "duration": 183.3,
+   "thumb": "artwork/thumb-06.jpg",
+   "cover": "artwork/track-06.jpg",
+   "loop": "loops/loop-06.mp4",
+   "lyrics_file": "lyrics/06.txt",
+   "note": "DRINK AND IT HUMS. STOP AND IT HURTS.",
+   "hook": "DRINK AND IT HUMS. STOP AND IT HURTS.",
+   "bpm": 100,
+   "target_seconds": 195,
+   "palette": [
+    "#0b1417",
+    "#050607",
+    "#7ff6ff"
+   ],
+   "real": "Fermented mare's milk (airag) and its distilled form, lightning glass (fulgurite) found in sand, the Mongol army's strict decimal units of ten, hundred, thousand and ten thousand.",
+   "invented": "The drug, the Dry Camps, and the Khan staying sober. The album's single: the hook is the business model.",
+   "style_prompt": "hypnotic dark trap with industrial pulse, 100 BPM half-time, sub bass that idles like an engine, throat-singing pad, pitched-down chant on the hook, sticky and mean, cold deadpan verses that lean into a melodic hook, sparse but heavy",
+   "pick_criteria": "The hook is the catchiest thing on the album. The chant is pitched down. The verses stay deadpan.",
+   "suno_id": "144cfebc-3b88-4628-b9af-7cfec64146d0",
+   "suno_url": "https://suno.com/song/144cfebc-3b88-4628-b9af-7cfec64146d0",
+   "selection": "OPERATOR SELECTED: take 2 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t2",
+   "alternates": [
+    {
+     "label": "Alt take (take 1)",
+     "src": "audio/alt/06-airag-black.mp3",
+     "duration": 189.91,
+     "suno_id": "e974c508-743f-4629-8a96-3665db68525d",
+     "suno_url": "https://suno.com/song/e974c508-743f-4629-8a96-3665db68525d"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320047,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 5.0,
+    "true_peak_dbfs": -1.0,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.3
+   }
+  },
+  {
+   "n": 7,
+   "title": "Idle",
+   "src": "audio/07-idle.mp3",
+   "download": "audio/07-idle.mp3",
+   "duration": 83.41,
+   "thumb": "artwork/thumb-07.jpg",
+   "cover": "artwork/track-07.jpg",
+   "loop": "loops/loop-07.mp4",
+   "lyrics_file": "lyrics/07.txt",
+   "note": "COUNT THEM.",
+   "hook": "COUNT THEM.",
+   "bpm": 55,
+   "target_seconds": 90,
+   "palette": [
+    "#2a2118",
+    "#0a0806",
+    "#e8c27a"
+   ],
+   "real": "Mongol eagle hunting, and the caravan massacre at Otrar that starts the Khwarazm war.",
+   "invented": "The sound of a hundred thousand engines idling. The calm before the loudest track.",
+   "style_prompt": "dark ambient, 55 BPM, no drums, a low two-beat engine chuff as the only pulse, distant golden eagle cry, wind, one long bowed morin khuur note, close-mic'd breathing, one spoken passage in a near-whisper, no hook",
+   "pick_criteria": "No beat at all. The whispered passage is intelligible. If Suno sings it, use the fallback in the brief.",
+   "suno_id": "e865a04b-4a60-43e1-adde-94ec11f0185d",
+   "suno_url": "https://suno.com/song/e865a04b-4a60-43e1-adde-94ec11f0185d",
+   "selection": "OPERATOR SELECTED: take 2 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t2",
+   "alternates": [
+    {
+     "label": "Alt take (take 1)",
+     "src": "audio/alt/07-idle.mp3",
+     "duration": 89.23,
+     "suno_id": "7eabd47e-7110-4bbd-bc09-b88389c8470e",
+     "suno_url": "https://suno.com/song/7eabd47e-7110-4bbd-bc09-b88389c8470e"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320104,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -16.0,
+    "lra": 5.9,
+    "true_peak_dbfs": -1.3,
+    "alt_loudness_lufs": -16.0,
+    "alt_true_peak_dbfs": -2.2
+   }
+  },
+  {
+   "n": 8,
+   "title": "The Cistern",
+   "src": "audio/08-the-cistern.mp3",
+   "download": "audio/08-the-cistern.mp3",
+   "duration": 204.7,
+   "thumb": "artwork/thumb-08.jpg",
+   "cover": "artwork/track-08.jpg",
+   "loop": "loops/loop-08.mp4",
+   "lyrics_file": "lyrics/08.txt",
+   "note": "THE GATES CAME OPEN FROM THE INSIDE",
+   "hook": "THE GATES CAME OPEN FROM THE INSIDE",
+   "bpm": 88,
+   "target_seconds": 240,
+   "palette": [
+    "#10202a",
+    "#05080b",
+    "#8fd0e8"
+   ],
+   "real": "The governor of Otrar, Inalchuq, has a caravan of roughly 450 merchants killed. The shah kills the envoy sent to ask for redress and burns the beards of his escorts. Otrar's siege is recorded at about five months. Inalchuq is said to have died with molten silver poured into his eyes and ears.",
+   "invented": "The poisoned water, the nineteen mornings, and the siege being a cover story. The centrepiece.",
+   "style_prompt": "epic dark hip hop, 88 BPM building, war-drum toms, an engine roar swelling under the hook, low brass drone, deadpan narration getting colder as it escalates, a near-silent breakdown before the last verse",
+   "pick_criteria": "The structure builds. The breakdown before verse 3 is nearly silent. The dog drinking line lands.",
+   "suno_id": "fa4abdd4-1c14-454b-9e69-f812fada8c53",
+   "suno_url": "https://suno.com/song/fa4abdd4-1c14-454b-9e69-f812fada8c53",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/08-the-cistern.mp3",
+     "duration": 176.51,
+     "suno_id": "aae1c2d9-3dc5-46b4-be2a-26fda789b7ca",
+     "suno_url": "https://suno.com/song/aae1c2d9-3dc5-46b4-be2a-26fda789b7ca"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320042,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.3,
+    "lra": 5.6,
+    "true_peak_dbfs": -1.5,
+    "alt_loudness_lufs": -14.0,
+    "alt_true_peak_dbfs": -1.2
+   }
+  },
+  {
+   "n": 9,
+   "title": "Nice House, Shame About the Fire",
+   "src": "audio/09-nice-house-shame-about-the-fire.mp3",
+   "download": "audio/09-nice-house-shame-about-the-fire.mp3",
+   "duration": 143.62,
+   "thumb": "artwork/thumb-09.jpg",
+   "cover": "artwork/track-09.jpg",
+   "loop": "loops/loop-09.mp4",
+   "lyrics_file": "lyrics/09.txt",
+   "note": "NICE HOUSE. SHAME ABOUT THE FIRE.",
+   "hook": "NICE HOUSE. SHAME ABOUT THE FIRE.",
+   "bpm": 96,
+   "target_seconds": 190,
+   "palette": [
+    "#3a1608",
+    "#0e0603",
+    "#ffb12e"
+   ],
+   "real": "Plutarch's account of Crassus buying burning buildings and then sending in his fire crew (a reputation, not proven). The roughly 6,000 captured rebels crucified along the Appian Way after the Spartacus revolt. Genghis taking Bukhara in 1220.",
+   "invented": "A broker who bought the name and the trade with the business, the fire at the camp, and the reversal. The one track where the Khan sounds amused.",
+   "style_prompt": "swaggering menacing hip hop diss, 96 BPM, bouncy but cold, tuba-like sub bass, brass stabs, a bucket clanging for percussion, the Khan sounds amused for the first time on the album, mocking half-sung hook with the same deadpan underneath",
+   "pick_criteria": "The Khan sounds amused. The shouted line drops the beat out. The hook is mocking but still deadpan.",
+   "suno_id": "13132b7e-6ed4-40b0-96b7-01ce814fb137",
+   "suno_url": "https://suno.com/song/13132b7e-6ed4-40b0-96b7-01ce814fb137",
+   "selection": "OPERATOR SELECTED: take 2 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t2",
+   "alternates": [
+    {
+     "label": "Alt take (take 1)",
+     "src": "audio/alt/09-nice-house-shame-about-the-fire.mp3",
+     "duration": 160.18,
+     "suno_id": "2f611948-2c53-43df-bc8c-265b328ae9df",
+     "suno_url": "https://suno.com/song/2f611948-2c53-43df-bc8c-265b328ae9df"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320060,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -14.0,
+    "lra": 4.0,
+    "true_peak_dbfs": -1.2,
+    "alt_loudness_lufs": -14.3,
+    "alt_true_peak_dbfs": -1.2
+   }
+  },
+  {
+   "n": 10,
+   "title": "The Great Silence",
+   "src": "audio/10-the-great-silence.mp3",
+   "download": "audio/10-the-great-silence.mp3",
+   "duration": 192.21,
+   "thumb": "artwork/thumb-10.jpg",
+   "cover": "artwork/track-10.jpg",
+   "loop": "loops/loop-10.mp4",
+   "lyrics_file": "lyrics/10.txt",
+   "note": "WRITE NOTHING DOWN.",
+   "hook": "WRITE NOTHING DOWN.",
+   "bpm": 60,
+   "target_seconds": 210,
+   "palette": [
+    "#1a1a16",
+    "#060605",
+    "#d8d2bc"
+   ],
+   "real": "He dies in 1227 during the Western Xia campaign, cause unknown. The burial place has never been found. Later legends say the funeral escort killed everyone it met and a river was turned over the grave.",
+   "invented": "The engines buried with him, the burned records, and the reason history says fast horsemen. The payoff for the whole premise.",
+   "style_prompt": "slow ominous cinematic outro, 60 BPM, engines idling as the only drums, shutting off one at a time across the track, throat-singing pad, one long morin khuur note, flat tired narration with no flourish, final twenty seconds just wind and a dog",
+   "pick_criteria": "The engines drop out one at a time. The last twenty seconds are only wind and one bark. 'Somebody didn't' is spoken, not sung.",
+   "suno_id": "0cd2f924-766b-4a1d-96da-cb7d2306d393",
+   "suno_url": "https://suno.com/song/0cd2f924-766b-4a1d-96da-cb7d2306d393",
+   "selection": "OPERATOR SELECTED: take 1 won on the automated score in ana/picks.json; NOT human-auditioned",
+   "winner_take": "t1",
+   "alternates": [
+    {
+     "label": "Alt take (take 2)",
+     "src": "audio/alt/10-the-great-silence.mp3",
+     "duration": 187.4,
+     "suno_id": "f10f1b53-8323-4762-9e8d-64a42ea42415",
+     "suno_url": "https://suno.com/song/f10f1b53-8323-4762-9e8d-64a42ea42415"
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 320045,
+    "sample_rate": "44100",
+    "channels": 2,
+    "loudness_lufs": -16.0,
+    "lra": 8.1,
+    "true_peak_dbfs": -1.6,
+    "alt_loudness_lufs": -16.0,
+    "alt_true_peak_dbfs": -1.5
+   }
+  }
+ ]
+}

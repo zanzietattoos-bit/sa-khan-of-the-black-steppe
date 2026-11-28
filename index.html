@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>THE KHAN OF THE BLACK STEPPE — Signal Archive</title>
+<link rel="stylesheet" href="shared/archive.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<nav class="sa-nav"><a href="https://zanzietattoos-bit.github.io/signal-archive/">&larr; Signal Archive</a><strong>THE KHAN OF THE BLACK STEPPE</strong></nav>
+<header class="hero">
+ <div class="hero-in">
+  <div class="kicker">CHIMERA &middot; ten tracks &middot; one flat voice</div>
+  <h1 class="title disp">The Khan of the <span>Black Steppe</span></h1>
+  <p class="sub">He counts women, horses, grain and fuel in the same breath. Then he orders the records burned.</p>
+ </div>
+</header>
+<div class="haz"></div>
+<div class="wrap">
+ <aside class="side">
+  <figure class="khan"><figcaption>The Khan, on an engine-horse</figcaption><img src="artwork/khan.webp" alt="Illustration: a hooded rider on an iron engine-horse carrying a banner" width="800" height="1066"></figure>
+  <section class="about" aria-labelledby="abh"><h2 class="disp" id="abh">About this record</h2><p id="desc"></p><p class="mono" id="meta"></p><span class="notfe">Not a Fare Evaders release</span></section>
+ </aside>
+ <main>
+  <section class="deck" aria-label="Album player">
+   <video id="loop" muted loop playsinline preload="none" poster="artwork/cover.jpg"></video>
+   <div class="now">
+    <div class="cnt" id="cnt">Track 00 of 10</div>
+    <div class="hook disp" id="hook">Press play</div>
+    <p class="ptitle disp" id="ptitle">THE KHAN OF THE BLACK STEPPE</p>
+    <div class="chips" id="chips"></div>
+    <div class="ledg" id="ledg" hidden><div><b>Real</b><span id="real"></span></div><div><b>Invented</b><span id="inv"></span></div></div>
+   </div>
+   <div id="player"></div>
+  </section>
+ </main>
+</div>
+<div class="haz"></div>
+<section class="credits" aria-labelledby="crh"><h2 class="disp" id="crh">Credits</h2><div id="credits"></div></section>
+<button class="rusty" id="rusty" type="button" aria-label="Rusty the dog. Press to make him bark."><img src="artwork/rusty.webp" alt="" width="74" height="74"><span class="bub" id="bub">WOOF</span></button>
+<script src="manifest.js"></script>
+<script src="shared/signal-player.js"></script>
+<script>
+(function(){
+ var M=window.ALBUM_MANIFEST, root=document.getElementById('player'), N=M.tracks.length;
+ var api=SignalPlayer.mount(root,M);
+ var $=function(i){return document.getElementById(i)};
+ $('desc').textContent=M.description;
+ $('meta').textContent=N+' tracks \u00b7 '+SignalPlayer.fmt(M.total_duration)+' \u00b7 MP3 (winning takes) + one alternate take each';
+ var c=M.credits, ch=$('credits');
+ [['Artist name on the album: '+c.artist_name+'. '+c.release+'.'],['Lyrics: '+c.lyrics+'.'],['Music and voice: '+c.voice_and_music],['Art: '+c.artwork],[c.archive_note],
+  ['Take selection: '+M.selection_status+' Known caveats: the automated tagger found no dog, bark or wind in any take, the backing dips under the [Snap] line in tracks 05 and 09, and the winner of track 07 reads as spoken.'],['Audio: '+M.audio_note]].forEach(function(r,i){var p=document.createElement('p');p.textContent=r[0];if(i>=5)p.className='tiny';ch.appendChild(p);});
+ var vid=$('loop'), still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ root.addEventListener('sp:track',function(e){
+  var t=e.detail.track, a=e.detail.alt>=0?M.tracks[e.detail.index].alternates[e.detail.alt]:null;
+  $('cnt').textContent='Track '+('0'+t.n).slice(-2)+' of '+N+(a?' \u00b7 ALTERNATE TAKE':' \u00b7 WINNING TAKE');
+  $('hook').textContent=t.hook; $('ptitle').textContent=t.title;
+  var pal=t.palette||[]; if(pal[2]) document.documentElement.style.setProperty('--acc',pal[2]);
+  $('chips').innerHTML=''; ['BPM '+t.bpm,'Target '+SignalPlayer.fmt(t.target_seconds)].forEach(function(s){var x=document.createElement('span');x.className='chip';x.textContent=s;$('chips').appendChild(x);});
+  $('real').textContent=t.real; $('inv').textContent=t.invented; $('ledg').hidden=false;
+  if(!still){ if(vid.getAttribute('data-src')!==t.loop){vid.setAttribute('data-src',t.loop);vid.src=t.loop;} var pr=vid.play(); if(pr&&pr.catch)pr.catch(function(){}); }
+  else{vid.removeAttribute('src');vid.poster=t.cover;}
+ });
+ var r=$('rusty'), words=['WOOF','ARF','WOOF WOOF','YAP'], bt;
+ r.addEventListener('click',function(){$('bub').textContent=words[Math.floor(Math.random()*words.length)];r.classList.add('bark');clearTimeout(bt);bt=setTimeout(function(){r.classList.remove('bark')},800);});
+})();
+</script>
+</body>
+</html>
